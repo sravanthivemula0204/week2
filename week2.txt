@@ -7,7 +7,7 @@
 <center>
 <h1>Registration Form</h1>
 </br>
-<table cell padding="1" align="center">
+<table cell padding="1" align="left">
 <tr><td><b>UserName:"</br></td>
 <td><input type="text"name:"username"></td></tr>
 
